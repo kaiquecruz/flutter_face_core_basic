@@ -4,7 +4,7 @@ description:
   Use as dependency with flutter_face_api.
 repository: https://github.com/regulaforensics/flutter_face_api
 issue_tracker: https://github.com/regulaforensics/flutter_face_api/issues
-version: 8.3.635
+version: 8.4.761
 
 environment:
   sdk: '>=3.1.5 <4.0.0'
@@ -18,7 +18,6 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.regula.plugin.facesdk.core
-        pluginClass: FlutterFaceCorePlugin
+        ffiPlugin: true
       ios:
-        pluginClass: FlutterFaceCorePlugin
+        ffiPlugin: true
