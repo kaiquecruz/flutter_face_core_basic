@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'flutter_face_core_basic'
-  s.version          = '8.4.761'
+  s.version          = '8.5.830'
   s.summary          = 'A new flutter plugin project.'
   s.description      = 'A new flutter plugin project.'
   s.homepage         = 'http://example.com'

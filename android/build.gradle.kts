@@ -23,5 +23,5 @@ android {
 }
 
 dependencies {
-    implementation("com.regula.face.core:basic:8.4.2127")
+    implementation("com.regula.face.core:basic:8.5.2314")
 }
