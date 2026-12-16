@@ -7,5 +7,5 @@ Pod::Spec.new do |s|
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
   s.platform = :ios, '15.0'
-  s.dependency 'FaceCoreBasic', '8.2.2127'
+  s.dependency 'FaceCoreBasic', '8.5.2926'
 end
